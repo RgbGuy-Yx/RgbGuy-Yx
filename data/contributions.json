@@ -1,47 +1,12 @@
 {
-  "total_contributions": 425,
-  "current_streak": 11,
+  "total_contributions": 428,
+  "current_streak": 12,
   "longest_streak": 29,
   "record_day": {
     "date": "2026-02-08",
     "count": 18
   },
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-12-09",
-      "level": 3,
-      "count": 7
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1859,12 +1824,17 @@
     },
     {
       "date": "2026-12-12",
-      "level": 2,
-      "count": 6
+      "level": 3,
+      "count": 7
+    },
+    {
+      "date": "2026-12-13",
+      "level": 1,
+      "count": 2
     }
   ],
-  "start_date": "2025-12-07",
-  "end_date": "2026-12-12",
+  "start_date": "2025-12-14",
+  "end_date": "2026-12-13",
   "username": "RgbGuy-Yx",
-  "updated_at": "2026-12-12T22:04:14.106005+00:00"
+  "updated_at": "2026-12-13T21:27:13.481957+00:00"
 }
